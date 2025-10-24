@@ -18,6 +18,7 @@ This repository contains various Reinforcement Learning (RL) projects covering d
 - `random walk n-step TD experiments`
 - `mazes`
 - `expected vs. sample updates`
+- `trajectory sampling`
 
 Each folder contains a self-contained implementation of a classical RL problem or experiment.
 
