@@ -17,7 +17,7 @@ Key points:
 ## Project structure
 
 ```
-expectation-vs-sample/
+updates-comparison/
 ├── src/
 │   └── expectation_vs_sample.py    # Error calculation implementation
 ├── notebooks/
